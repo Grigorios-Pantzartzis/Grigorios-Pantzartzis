@@ -1,16 +1,17 @@
-## Hi there 👋
+Hey there, I'm Grigorios Pantzartzis 👋
 
-<!--
-**Grigorios-Pantzartzis/Grigorios-Pantzartzis** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a Computer Science graduate passionate about AI, Data Analysis, and technology. I am currently actively looking for full-time opportunities to start my career in the tech industry.
 
-Here are some ideas to get you started:
+  🚀 Who I am & What I'm doing
+- 🎓 Recent CS Grad ready to tackle real-world problems.
+- 🤖 Exploring and building projects around Artificial Intelligence.
+- 📊 Analyzing data to extract meaningful and actionable insights.
+- 💼 Actively applying for roles in Data, AI, and Software Engineering.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🛠️ Tools & Technologies I use
+ - Languages: Python, SQL, 
+ - Data & AI: Pandas, NumPy, Scikit-Learn, 
+ - Tools: Git, GitHub, VS Code, Jupyter 
+
+📫 How to reach me
+- 💼 LinkedIn: [Βάλε το Link σου εδώ]
