@@ -14,4 +14,4 @@ I'm a Computer Science graduate passionate about AI, Data Analysis, and technolo
  - Tools: Git, GitHub, VS Code, Jupyter 
 
 📫 How to reach me
-- 💼 LinkedIn: [Βάλε το Link σου εδώ]
+- 💼 LinkedIn:
